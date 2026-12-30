@@ -1,15 +1,168 @@
 {
- "auto": false,
+ "auto": true,
  "checked": "2026-12-30",
+ "miss": [],
  "list": [
   {
-   "id": "lh-juam",
+   "id": "ah-2026000616",
+   "kind": "priv",
+   "org": "청약홈",
+   "type": "민영 분양",
+   "name": "검단 서해그랑블 라비에",
+   "at": "인천 검단구 왕길동",
+   "g": "인천",
+   "reg": 0,
+   "steps": [
+    [
+     "특별공급",
+     "2026-12-28"
+    ],
+    [
+     "1순위",
+     "2026-12-29"
+    ],
+    [
+     "2순위",
+     "2026-12-30"
+    ]
+   ],
+   "res": "2027-01-07",
+   "units": 620,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616",
+   "direct": true,
+   "price": 59980,
+   "area": 84,
+   "priceNote": "가장 높은 분양가 기준이에요."
+  },
+  {
+   "id": "ah-2026000628",
+   "kind": "priv",
+   "org": "청약홈",
+   "type": "민영 분양",
+   "name": "영종에테르자이르네",
+   "at": "인천 영종구 운남동",
+   "g": "인천",
+   "reg": 0,
+   "steps": [
+    [
+     "특별공급",
+     "2026-12-28"
+    ],
+    [
+     "1순위",
+     "2026-12-29"
+    ],
+    [
+     "2순위",
+     "2026-12-30"
+    ]
+   ],
+   "res": "2027-01-07",
+   "units": 438,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+   "direct": true,
+   "price": 59370,
+   "area": 84,
+   "priceNote": "가장 높은 분양가 기준이에요."
+  },
+  {
+   "id": "ah-2026000642",
+   "kind": "priv",
+   "org": "청약홈",
+   "type": "민영 분양",
+   "name": "지웰 엘리움 양주 덕계역(2회차)",
+   "at": "경기 양주시 덕계공업지구 덕계동",
+   "g": "양주시",
+   "reg": 0,
+   "steps": [
+    [
+     "특별공급",
+     "2026-12-28"
+    ],
+    [
+     "1순위",
+     "2026-12-29"
+    ],
+    [
+     "2순위",
+     "2026-12-30"
+    ]
+   ],
+   "res": "2027-01-06",
+   "units": 240,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642",
+   "direct": true,
+   "price": 35100,
+   "area": 49,
+   "priceNote": "가장 높은 분양가 기준이에요."
+  },
+  {
+   "id": "ah-2026000648",
+   "kind": "pub",
+   "org": "청약홈",
+   "type": "공공분양",
+   "name": "수원당수지구 B-3블록 공공분양주택",
+   "at": "경기 수원시 권선구 당수동",
+   "g": "수원시",
+   "reg": 0,
+   "steps": [
+    [
+     "1순위",
+     "2026-12-28",
+     "2026-12-29"
+    ],
+    [
+     "2순위",
+     "2026-12-30"
+    ]
+   ],
+   "res": "2027-01-14",
+   "units": 394,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
+   "direct": true,
+   "price": 50801,
+   "area": 59,
+   "priceNote": "가장 높은 분양가 기준이에요."
+  },
+  {
+   "id": "ah-2026930054",
+   "kind": "left",
+   "org": "청약홈",
+   "type": "불법행위 재공급",
+   "name": "동작 보라매역 프리센트",
+   "at": "서울 동작구 신대방동",
+   "g": "서울",
+   "reg": 1,
+   "steps": [
+    [
+     "특별공급",
+     "2026-12-29"
+    ],
+    [
+     "일반공급",
+     "2026-12-30"
+    ]
+   ],
+   "res": "2027-01-05",
+   "units": 2,
+   "req": {
+    "ask": "청약통장이 없어도 되지만 사는 곳 조건이 있을 수 있어요. 공고문에서 확인해 주세요."
+   },
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
+   "direct": true,
+   "price": 68700,
+   "area": 43,
+   "priceNote": "가장 높은 분양가 기준이에요."
+  },
+  {
+   "id": "my-21681",
    "kind": "rent",
    "org": "LH",
-   "type": "신혼희망타운 행복주택",
-   "name": "과천주암 C2블록",
+   "type": "행복주택",
+   "name": "과천주암 C2블록 신혼희망타운 행복주택",
    "at": "경기 과천시",
    "g": "과천시",
+   "reg": 1,
    "steps": [
     [
      "접수",
@@ -19,8 +172,10 @@
    ],
    "res": "2027-04-27",
    "units": 342,
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
+   "direct": true,
    "dep": [
-    20000
+    19960
    ],
    "mon": [
     80
@@ -38,8 +193,245 @@
     "add": true,
     "asset": 34500,
     "car": 4542
+   }
+  },
+  {
+   "id": "ah-2026000644",
+   "kind": "pub",
+   "org": "청약홈",
+   "type": "공공분양",
+   "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+   "at": "경기 시흥시 군자동",
+   "g": "시흥시",
+   "reg": 0,
+   "steps": [
+    [
+     "1순위",
+     "2026-12-21",
+     "2027-01-04"
+    ],
+    [
+     "2순위",
+     "2027-01-05"
+    ]
+   ],
+   "res": "2027-01-15",
+   "units": 301,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
+   "direct": true,
+   "price": 47048,
+   "area": 59,
+   "priceNote": "가장 높은 분양가 기준이에요."
+  },
+  {
+   "id": "ah-2026910322",
+   "kind": "left",
+   "org": "청약홈",
+   "type": "무순위(줍줍)",
+   "name": "청계 노르웨이숲(15차)",
+   "at": "서울 중구 황학동",
+   "g": "서울",
+   "reg": 1,
+   "steps": [
+    [
+     "청약",
+     "2027-01-04",
+     "2027-01-05"
+    ]
+   ],
+   "res": "2027-01-08",
+   "units": 10,
+   "req": {
+    "ask": "청약통장이 없어도 되지만 사는 곳 조건이 있을 수 있어요. 공고문에서 확인해 주세요."
    },
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026"
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
+   "direct": true,
+   "price": 74826,
+   "area": 39,
+   "priceNote": "가장 높은 분양가 기준이에요."
+  },
+  {
+   "id": "ah-2026000613",
+   "kind": "priv",
+   "org": "청약홈",
+   "type": "민영 분양",
+   "name": "장안 솔렌시아 아파트",
+   "at": "서울 동대문구 장안동",
+   "g": "서울",
+   "reg": 1,
+   "steps": [
+    [
+     "특별공급",
+     "2026-12-31"
+    ],
+    [
+     "1순위 서울",
+     "2027-01-04"
+    ],
+    [
+     "1순위 그 밖",
+     "2027-01-05"
+    ],
+    [
+     "2순위",
+     "2027-01-06"
+    ]
+   ],
+   "res": "2027-01-12",
+   "units": 39,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+   "direct": true,
+   "price": 79700,
+   "area": 59,
+   "priceNote": "가장 높은 분양가 기준이에요."
+  },
+  {
+   "id": "ah-2026000651",
+   "kind": "priv",
+   "org": "청약홈",
+   "type": "민영 분양",
+   "name": "영등포자이 디그니티(조합원 취소분)",
+   "at": "서울 영등포구 양평동1가",
+   "g": "서울",
+   "reg": 1,
+   "steps": [
+    [
+     "1순위 서울",
+     "2027-01-04"
+    ],
+    [
+     "1순위 그 밖",
+     "2027-01-05"
+    ],
+    [
+     "2순위",
+     "2027-01-06"
+    ]
+   ],
+   "res": "2027-01-12",
+   "units": 4,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651",
+   "direct": true,
+   "price": 183400,
+   "area": 59,
+   "priceNote": "가장 높은 분양가 기준이에요."
+  },
+  {
+   "id": "my-21692",
+   "kind": "rent",
+   "org": "LH",
+   "type": "행복주택 예비입주자",
+   "name": "서울양원S2BL 신혼희망타운 행복주택",
+   "at": "서울 중랑구",
+   "g": "서울",
+   "reg": 1,
+   "steps": [
+    [
+     "접수",
+     "2027-01-04",
+     "2027-01-06"
+    ]
+   ],
+   "res": "2027-05-27",
+   "units": 11,
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021143&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
+   "direct": true,
+   "dep": [
+    12409
+   ],
+   "mon": [
+    47
+   ],
+   "who": [
+    "new",
+    "eng",
+    "sp"
+   ],
+   "req": {
+    "inc": [
+     100,
+     120
+    ],
+    "add": true,
+    "asset": 34500,
+    "car": 4542
+   }
+  },
+  {
+   "id": "my-21693",
+   "kind": "rent",
+   "org": "LH",
+   "type": "행복주택 예비입주자",
+   "name": "서울공릉, 서울양원S1BL 행복주택",
+   "at": "서울 노원구·중랑구",
+   "g": "서울",
+   "reg": 1,
+   "steps": [
+    [
+     "접수",
+     "2027-01-04",
+     "2027-01-06"
+    ]
+   ],
+   "res": "2027-05-27",
+   "units": 228,
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021142&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "direct": true,
+   "dep": [
+    3365,
+    3400
+   ],
+   "mon": [
+    13,
+    14
+   ],
+   "who": [
+    "yng",
+    "new",
+    "eng",
+    "sp",
+    "old"
+   ],
+   "req": {
+    "inc": [
+     100,
+     120
+    ],
+    "add": true,
+    "asset": 34500,
+    "car": 4542,
+    "ask": "청년, 신혼부부 등 어느 계층을 뽑는지는 공고문에서 확인해 주세요."
+   }
+  },
+  {
+   "id": "my-21700",
+   "kind": "rent",
+   "org": "광명도시공사",
+   "type": "행복주택",
+   "name": "광명소하 행복주택(일자리연계형 지원주택) 입주자 추가모집",
+   "at": "경기 광명시",
+   "g": "광명시",
+   "reg": 1,
+   "steps": [
+    [
+     "접수",
+     "2027-01-04",
+     "2027-01-06"
+    ]
+   ],
+   "res": "2027-04-02",
+   "units": 8,
+   "url": "https://house.gmuc.co.kr/?menu=notice",
+   "direct": true,
+   "dep": [
+    4556
+   ],
+   "mon": [
+    10
+   ],
+   "req": {
+    "ask": "일하는 곳이나 직업에 조건이 있는 공고예요. 공고문에서 확인해 주세요."
+   }
   },
   {
    "id": "sh-miri9",
@@ -75,7 +467,7 @@
    "url": "https://www.i-sh.co.kr/app/index.do"
   },
   {
-   "id": "dh-banpo",
+   "id": "ah-2026000608",
    "kind": "priv",
    "org": "청약홈",
    "type": "민영 분양",
@@ -103,93 +495,14 @@
    ],
    "res": "2027-01-13",
    "units": 1801,
-   "price": 240000,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+   "direct": true,
+   "price": 244760,
    "area": 59,
-   "priceNote": "3.3㎡당 9,768만 원이라 가장 작은 전용 59㎡도 24억 원 안팎으로 보여요.",
-   "url": "https://www.applyhome.co.kr/"
+   "priceNote": "가장 높은 분양가 기준이에요."
   },
   {
-   "id": "gm-geomo",
-   "kind": "pub",
-   "org": "청약홈",
-   "type": "공공분양 본청약",
-   "name": "시흥거모 A-10블록",
-   "at": "경기 시흥시",
-   "g": "시흥시",
-   "reg": 0,
-   "steps": [
-    [
-     "청약",
-     "2026-12-21",
-     "2027-01-05"
-    ]
-   ],
-   "res": "2027-01-15",
-   "url": "https://www.applyhome.co.kr/",
-   "more": "사전청약 당첨자 접수가 함께 들어 있는 일정이에요. 일반 신청 날짜는 공고문에서 확인해 주세요."
-  },
-  {
-   "id": "solencia",
-   "kind": "priv",
-   "org": "청약홈",
-   "type": "민영 분양",
-   "name": "장안 솔렌시아",
-   "at": "서울",
-   "g": "서울",
-   "reg": 1,
-   "steps": [
-    [
-     "청약",
-     "2026-12-31",
-     "2027-01-06"
-    ]
-   ],
-   "res": "2027-01-12",
-   "url": "https://www.applyhome.co.kr/"
-  },
-  {
-   "id": "cheonggye",
-   "kind": "left",
-   "org": "청약홈",
-   "type": "무순위(줍줍)",
-   "name": "청계 노르웨이숲 15차",
-   "at": "서울",
-   "g": "서울",
-   "steps": [
-    [
-     "청약",
-     "2027-01-04",
-     "2027-01-05"
-    ]
-   ],
-   "res": "2027-01-08",
-   "req": {
-    "ask": "무순위는 청약통장이 없어도 되지만 사는 곳 조건이 있을 수 있어요. 공고문에서 확인해 주세요."
-   },
-   "url": "https://www.applyhome.co.kr/"
-  },
-  {
-   "id": "dignity",
-   "kind": "priv",
-   "org": "청약홈",
-   "type": "민영 분양(조합원 취소분)",
-   "name": "영등포자이 디그니티",
-   "at": "서울",
-   "g": "서울",
-   "reg": 1,
-   "steps": [
-    [
-     "청약",
-     "2027-01-04",
-     "2027-01-06"
-    ]
-   ],
-   "res": "2027-01-12",
-   "url": "https://www.applyhome.co.kr/",
-   "more": "조합원이 취소한 집만 다시 파는 공고라 물량이 적을 수 있어요."
-  },
-  {
-   "id": "foresthill",
+   "id": "ah-2026000652",
    "kind": "priv",
    "org": "청약홈",
    "type": "민영 분양",
@@ -217,151 +530,21 @@
    ],
    "res": "2027-01-13",
    "units": 77,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
+   "direct": true,
    "price": 99600,
    "area": 59,
-   "priceNote": "전용 59㎡ 가장 높은 분양가 기준이에요.",
-   "url": "https://www.applyhome.co.kr/",
-   "more": "전용 36~84㎡이고 2029년 5월 입주 예정이에요."
+   "priceNote": "가장 높은 분양가 기준이에요."
   },
   {
-   "id": "jinwi",
-   "kind": "priv",
-   "org": "청약홈",
-   "type": "민영 분양(조합원 취소분)",
-   "name": "진위역 서희스타힐스 더 파크뷰",
-   "at": "경기 평택시",
-   "g": "평택시",
-   "reg": 0,
-   "steps": [
-    [
-     "청약",
-     "2027-01-07",
-     "2027-01-11"
-    ]
-   ],
-   "res": "2027-01-18",
-   "url": "https://www.applyhome.co.kr/",
-   "more": "조합원이 취소한 집만 다시 파는 공고라 물량이 적을 수 있어요."
-  },
-  {
-   "id": "lh-gongneung",
+   "id": "my-21698",
    "kind": "rent",
    "org": "LH",
    "type": "행복주택 예비입주자",
-   "name": "서울공릉·서울양원 S1블록",
-   "at": "서울 노원구·중랑구",
-   "g": "서울",
-   "steps": [
-    [
-     "접수",
-     "2027-01-04",
-     "2027-01-06"
-    ]
-   ],
-   "res": "2027-05-27",
-   "units": 228,
-   "dep": [
-    3365,
-    3400
-   ],
-   "mon": [
-    13,
-    14
-   ],
-   "who": [
-    "yng",
-    "new",
-    "eng",
-    "sp",
-    "old"
-   ],
-   "req": {
-    "inc": [
-     100,
-     120
-    ],
-    "add": true,
-    "asset": 34500,
-    "car": 4542,
-    "ask": "청년, 신혼부부 등 어느 계층을 뽑는지는 공고문에서 확인해 주세요."
-   },
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026"
-  },
-  {
-   "id": "lh-yangwon",
-   "kind": "rent",
-   "org": "LH",
-   "type": "신혼희망타운 행복주택 예비입주자",
-   "name": "서울양원 S2블록",
-   "at": "서울 중랑구",
-   "g": "서울",
-   "steps": [
-    [
-     "접수",
-     "2027-01-04",
-     "2027-01-06"
-    ]
-   ],
-   "res": "2027-05-27",
-   "units": 11,
-   "dep": [
-    12000
-   ],
-   "mon": [
-    47
-   ],
-   "who": [
-    "new",
-    "eng",
-    "sp"
-   ],
-   "req": {
-    "inc": [
-     100,
-     120
-    ],
-    "add": true,
-    "asset": 34500,
-    "car": 4542
-   },
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026"
-  },
-  {
-   "id": "gm-soha",
-   "kind": "rent",
-   "org": "광명도시공사",
-   "type": "일자리연계형 행복주택",
-   "name": "광명소하",
-   "at": "경기 광명시",
-   "g": "광명시",
-   "steps": [
-    [
-     "접수",
-     "2027-01-04",
-     "2027-01-06"
-    ]
-   ],
-   "res": "2027-04-02",
-   "units": 8,
-   "dep": [
-    4556
-   ],
-   "mon": [
-    10
-   ],
-   "req": {
-    "ask": "일하는 곳이나 직업에 조건이 있는 공고예요. 공고문에서 확인해 주세요."
-   },
-   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcView.do"
-  },
-  {
-   "id": "lh-dangsu",
-   "kind": "rent",
-   "org": "LH",
-   "type": "신혼희망타운 행복주택 예비입주자",
-   "name": "수원당수 A-5블록",
+   "name": "수원당수 A-5블록 신혼희망타운 행복주택",
    "at": "경기 수원시 권선구",
    "g": "수원시",
+   "reg": 0,
    "steps": [
     [
      "접수",
@@ -371,14 +554,13 @@
    ],
    "res": "2027-04-15",
    "units": 120,
-   "unitNote": "이 가운데 80명은 주거약자용",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
+   "direct": true,
    "dep": [
-    8760,
-    10400
+    8760
    ],
    "mon": [
-    37,
-    44
+    37
    ],
    "who": [
     "new",
@@ -393,9 +575,89 @@
     "add": true,
     "asset": 34500,
     "car": 4542
-   },
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026",
-   "more": "2027년 6월 입주 예정이에요."
+   }
+  },
+  {
+   "id": "ah-2026000636",
+   "kind": "priv",
+   "org": "청약홈",
+   "type": "민영 분양",
+   "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+   "at": "경기 평택시 진위면",
+   "g": "평택시",
+   "reg": 0,
+   "steps": [
+    [
+     "특별공급",
+     "2027-01-07"
+    ],
+    [
+     "1순위",
+     "2027-01-08"
+    ],
+    [
+     "2순위",
+     "2027-01-11"
+    ]
+   ],
+   "res": "2027-01-18",
+   "units": 52,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
+   "direct": true,
+   "price": 49300,
+   "area": 59,
+   "priceNote": "가장 높은 분양가 기준이에요."
+  },
+  {
+   "id": "my-21713",
+   "kind": "rent",
+   "org": "LH",
+   "type": "매입임대 예비입주자",
+   "name": "[인천지역본부] 26년 8차 청년 매입임대주택",
+   "at": "인천 검단구",
+   "g": "인천",
+   "reg": 0,
+   "steps": [
+    [
+     "접수",
+     "2027-01-11",
+     "2027-01-12"
+    ]
+   ],
+   "res": "2027-03-18",
+   "units": 59,
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021240&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "direct": true,
+   "who": [
+    "yng"
+   ],
+   "req": {
+    "ask": "본인과 부모 소득을 함께 볼 수 있어요. 공고문에서 확인해 주세요."
+   }
+  },
+  {
+   "id": "my-21715",
+   "kind": "rent",
+   "org": "LH",
+   "type": "매입임대 예비입주자",
+   "name": "[서울지역본부] 집주인 임대주택",
+   "at": "서울 서대문구 외 4곳",
+   "g": "서울",
+   "reg": 1,
+   "steps": [
+    [
+     "접수",
+     "2027-01-11",
+     "2027-01-13"
+    ]
+   ],
+   "res": "2027-03-25",
+   "units": 26,
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021247&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
+   "direct": true,
+   "req": {
+    "ask": "소득과 자산 기준은 공고문에서 확인해 주세요."
+   }
   },
   {
    "id": "sh-happy3",
@@ -440,6 +702,59 @@
    },
    "url": "https://www.i-sh.co.kr/app/index.do",
    "more": "빈집 121가구와 예비입주자 365가구를 함께 뽑아요."
+  },
+  {
+   "id": "my-21710",
+   "kind": "rent",
+   "org": "LH",
+   "type": "50년임대 예비입주자",
+   "name": "문산당동1_(공임50년)예비입주자모집",
+   "at": "경기 파주시",
+   "g": "파주시",
+   "reg": 0,
+   "steps": [
+    [
+     "접수",
+     "2027-01-13",
+     "2027-01-14"
+    ]
+   ],
+   "res": "2027-03-15",
+   "units": 30,
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+   "direct": true,
+   "dep": [
+    2674
+   ],
+   "mon": [
+    7
+   ],
+   "req": {
+    "ask": "소득과 자산 기준은 공고문에서 확인해 주세요."
+   }
+  },
+  {
+   "id": "my-1540",
+   "kind": "pub",
+   "org": "LH",
+   "type": "공공분양",
+   "name": "안산신길2 A-1블록 신혼희망타운(공공분양)",
+   "at": "경기 안산시 단원구",
+   "g": "안산시",
+   "reg": 0,
+   "steps": [
+    [
+     "접수",
+     "2027-01-11",
+     "2027-01-19"
+    ]
+   ],
+   "res": "2027-01-29",
+   "units": 357,
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061243&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
+   "direct": true,
+   "price": 36649,
+   "priceNote": "가장 높은 분양가 기준이에요."
   },
   {
    "id": "sh-long52",
@@ -516,94 +831,6 @@
    "url": "https://www.i-sh.co.kr/app/index.do"
   },
   {
-   "id": "lh-munsan",
-   "kind": "rent",
-   "org": "LH",
-   "type": "50년 공공임대 예비입주자",
-   "name": "문산당동1",
-   "at": "경기 파주시 문산읍",
-   "g": "파주시",
-   "steps": [
-    [
-     "접수 마감",
-     "2027-01-14"
-    ]
-   ],
-   "req": {
-    "ask": "소득과 자산 기준은 공고문에서 확인해 주세요."
-   },
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026"
-  },
-  {
-   "id": "ay-youth",
-   "kind": "rent",
-   "org": "안양도시공사",
-   "type": "청년 행복주택 예비입주자",
-   "name": "삼신6차·비산초교",
-   "at": "경기 안양시 동안구",
-   "g": "안양시",
-   "steps": [
-    [
-     "선착순 접수",
-     "2026-11-30",
-     "2027-03-31"
-    ]
-   ],
-   "units": 13,
-   "always": true,
-   "dep": [
-    14000,
-    18000
-   ],
-   "mon": [
-    55,
-    72
-   ],
-   "who": [
-    "yng"
-   ],
-   "req": {
-    "inc": [
-     100,
-     120
-    ],
-    "add": true,
-    "asset": 34500,
-    "car": 4542,
-    "ask": "선착순이라 이미 끝났을 수 있어요. 신청 전에 남은 집이 있는지 확인해 주세요."
-   },
-   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcView.do"
-  },
-  {
-   "id": "lh-gunpo",
-   "kind": "rent",
-   "org": "LH",
-   "type": "영구임대 예비입주자",
-   "name": "군포시 영구임대",
-   "at": "경기 군포시",
-   "g": "군포시",
-   "steps": [
-    [
-     "접수",
-     "2027-01-25",
-     "2027-01-29"
-    ]
-   ],
-   "res": "2027-06-30",
-   "units": 170,
-   "dep": [
-    280
-   ],
-   "mon": [
-    6
-   ],
-   "req": {
-    "low": 70,
-    "ask": "생계·의료급여 수급자처럼 대상이 정해진 공고예요. 해당하는지 공고문에서 확인해 주세요."
-   },
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancList.do?mi=1026"
-  },
-  {
    "id": "gd-central",
    "kind": "priv",
    "org": "청약홈",
@@ -621,6 +848,128 @@
    "plan": true,
    "url": "https://www.applyhome.co.kr/",
    "more": "공고는 1월 15일에 나올 예정이에요."
+  },
+  {
+   "id": "my-1542",
+   "kind": "pub",
+   "org": "LH",
+   "type": "공공분양",
+   "name": "고양창릉 S-2블록 지분적립형 분양주택",
+   "at": "경기 고양시 덕양구",
+   "g": "고양시",
+   "reg": 0,
+   "steps": [
+    [
+     "접수",
+     "2027-01-25",
+     "2027-01-27"
+    ]
+   ],
+   "res": "2027-02-18",
+   "units": 284,
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061242&ccrCnntSysDsCd=02&uppAisTpCd=55&aisTpCd=55&mi=1027",
+   "direct": true,
+   "price": 55414,
+   "priceNote": "가장 높은 분양가 기준이에요."
+  },
+  {
+   "id": "my-1543",
+   "kind": "pub",
+   "org": "LH",
+   "type": "공공분양",
+   "name": "고양창릉 S-2블록 공공분양주택",
+   "at": "경기 고양시 덕양구",
+   "g": "고양시",
+   "reg": 0,
+   "steps": [
+    [
+     "접수",
+     "2027-01-25",
+     "2027-01-27"
+    ]
+   ],
+   "res": "2027-02-17",
+   "units": 773,
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061244&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+   "direct": true,
+   "price": 49470,
+   "priceNote": "가장 높은 분양가 기준이에요."
+  },
+  {
+   "id": "my-21709",
+   "kind": "rent",
+   "org": "LH",
+   "type": "영구임대 예비입주자",
+   "name": "군포시 영구임대주택",
+   "at": "경기 군포시",
+   "g": "군포시",
+   "reg": 0,
+   "steps": [
+    [
+     "접수",
+     "2027-01-25",
+     "2027-01-29"
+    ]
+   ],
+   "res": "2027-06-30",
+   "units": 170,
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021242&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+   "direct": true,
+   "dep": [
+    280,
+    281
+   ],
+   "mon": [
+    6
+   ],
+   "req": {
+    "low": 70,
+    "ask": "생계·의료급여 수급자처럼 대상이 정해진 공고예요. 해당하는지 공고문에서 확인해 주세요."
+   }
+  },
+  {
+   "id": "my-21629",
+   "kind": "rent",
+   "org": "안양도시공사",
+   "type": "행복주택 예비입주자",
+   "name": "안양시 청년임대주택(행복주택) 예비입주자(우선공급)",
+   "at": "경기 안양시 동안구",
+   "g": "안양시",
+   "reg": 1,
+   "steps": [
+    [
+     "계속 접수",
+     "2026-11-30",
+     "2027-03-31"
+    ]
+   ],
+   "res": "2027-03-31",
+   "units": 13,
+   "url": "https://auchome.auc.or.kr",
+   "direct": true,
+   "always": true,
+   "more": "오래 열려 있는 공고라 이미 다 찼을 수 있어요. 남은 집이 있는지 먼저 확인해 주세요.",
+   "dep": [
+    13560,
+    18018
+   ],
+   "mon": [
+    55,
+    72
+   ],
+   "who": [
+    "yng"
+   ],
+   "req": {
+    "inc": [
+     100,
+     120
+    ],
+    "add": true,
+    "asset": 34500,
+    "car": 4542,
+    "ask": "뽑는 계층과 순위는 공고문에서 확인해 주세요."
+   }
   }
  ]
 }
