@@ -77,6 +77,9 @@ function income(P, lo, hi, add) {
 }
 /* 분양: 특별공급과 1순위 가운데 되는 길을 찾는다 */
 function routes(n, P) {
+  const live = n.steps ? n.steps.filter(s => gap(s[2] || s[1]) >= 0).map(s => s[0]) : [], split = live.some(x => /순위|특별/.test(x)), special = !split || live.some(x => /특별/.test(x)), firstUp = !split || live.some(x => /1순위|특별/.test(x));
+  if (n.hope) { const w = ['new', 'eng', 'sp'].filter(x => P.who.has(x)); return P.home ? [{ s: 'no', t: '가족 모두 집이 없어야 해요.' }] : !w.length ? [{ s: 'no', t: '신혼부부, 예비 신혼부부, 6살 이하 아이를 키우는 한부모만 신청할 수 있어요.' }] : P.acc < 6 ? [{ s: 'no', t: '청약통장이 6개월을 넘어야 해요.' }] : P.asset > 36200 ? [{ s: 'no', t: '총자산이 3억 6,200만 원 이하여야 해요.' }] : [{ s: 'ask', t: `${KO[w[0]]} 대상이에요. 소득 기준은 공고문에서 확인해 주세요.` }]; }
+  if (!firstUp) return [P.acc ? { s: 'ask', n: '2순위', t: '지금은 2순위만 남았어요. 1순위에서 다 차지 않은 집만 받을 수 있어요.' } : { s: 'no', n: '2순위', t: '지금은 2순위만 남았고 청약통장이 있어야 해요.' }];
   const R = [], need = n.reg ? 24 : 12, pub = n.kind === 'pub', acc = m => P.acc >= m;
   if (P.home) return [{ s: 'no', n: '특별공급', t: '집이 있으면 신청할 수 없어요.' }, { s: 'ask', n: '1순위', t: '집이 있으면 가점이 없고 추첨 물량만 노릴 수 있어요.' }];
   if (P.who.has('new') || P.who.has('eng')) { const e = income(P, pub ? [130, 200] : [140, 160]); R.push(!acc(6) ? { s: 'no', n: '신혼부부 특별공급', t: '청약통장이 6개월을 넘어야 해요.' } : { s: e.s === 'ok' ? 'ok' : pub ? 'no' : 'ask', n: '신혼부부 특별공급', t: e.t + (e.s !== 'ok' && !pub ? ' 넘으면 자산 기준을 보고 추첨으로 뽑아요.' : '') }); }
@@ -84,8 +87,8 @@ function routes(n, P) {
   if (P.first && pub && !P.two && !P.kids) R.push({ s: 'no', n: '생애최초 특별공급', t: '공공분양은 결혼했거나 아이가 있어야 해요.' });
   else if (P.first && !P.two && !P.kids) R.push({ s: acc(need) ? 'ask' : 'no', n: '생애최초 특별공급', t: acc(need) ? '1인 가구는 일부 물량만 추첨으로 뽑아요.' : `청약통장 1순위(${need / 12}년)가 먼저예요.` });
   else if (P.first) R.push(!acc(need) ? { s: 'no', n: '생애최초 특별공급', t: `청약통장 1순위(${need / 12}년)가 먼저예요.` } : { s: 'ask', n: '생애최초 특별공급', t: '소득세를 5년 넘게 냈는지와 소득 기준을 공고문에서 확인해 주세요.' });
-  R.push(!acc(need) ? { s: 'no', n: '1순위', t: `청약통장이 ${need / 12}년을 넘어야 해요.` } : n.reg && !P.head ? { s: 'no', n: '1순위', t: '규제지역이라 세대주만 1순위가 돼요.' } : { s: 'ok', n: '1순위', t: `통장 ${need / 12}년을 채웠어요.${pub ? ' 저축한 금액이 많은 순서로 뽑아요.' : ' 가점과 추첨으로 나눠 뽑아요.'}` });
-  return R.sort((a, b) => RANK[a.s] - RANK[b.s]);
+  R.push(!acc(need) ? { s: 'no', n: '1순위', t: `청약통장이 ${need / 12}년을 넘어야 해요.` } : n.reg && !P.head ? { s: 'no', n: '1순위', t: '규제지역이라 세대주만 1순위가 돼요.' } : { s: pub && P.pct > (P.dual ? 200 : 100) ? 'ask' : 'ok', n: '1순위', t: `통장 ${need / 12}년을 채웠어요.${pub ? ' 저축한 금액이 많은 순서로 뽑아요. 전용 60㎡ 이하는 소득과 자산 기준도 있으니 공고문에서 확인해 주세요.' : ' 가점과 추첨으로 나눠 뽑아요.'}` });
+  return R.filter(x => special || !/특별공급/.test(x.n)).sort((a, b) => RANK[a.s] - RANK[b.s]);
 }
 /* 돌려주는 값: { lv 자격, why 이유들, money { s, t } } */
 function judge(n, P, ctx) {
@@ -124,6 +127,6 @@ function kinds(P) {
 }
 const api = { CHECKED, NOTICES, LATER, PLACES, INC, day, gap, first, last, me, judge, kinds, NOWN, auto: false };
 const good = n => n && typeof n.id === 'string' && n.name && Array.isArray(n.steps) && n.steps.length && n.steps.every(x => /^\d{4}-\d\d-\d\d$/.test(x[1]) && (!x[2] || /^\d{4}-\d\d-\d\d$/.test(x[2]))) && /^https:\/\//.test(n.url) && (n.kind === 'rent' || n.kind === 'left' ? n.req : true);
-api.use = d => { if (!d || !Array.isArray(d.list) || !/^\d{4}-\d\d-\d\d$/.test(d.checked)) return false; api.NOTICES = d.list.filter(good); api.CHECKED = d.checked; api.auto = !!d.auto; return true; };
+api.use = d => { if (!d || !Array.isArray(d.list) || !/^\d{4}-\d\d-\d\d$/.test(d.checked)) return false; api.NOTICES = d.list.filter(good); api.CHECKED = d.checked; api.auto = !!d.auto; const q = s => s.replace(/[^0-9a-z가-힣]/gi, ''); api.LATER = LATER.filter(l => !api.NOTICES.some(n => q(n.name).includes(q(l.name)) || q(l.name).includes(q(n.name)))); return true; };
 return api;
 })();
