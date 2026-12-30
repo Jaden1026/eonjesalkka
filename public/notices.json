@@ -1,200 +1,8 @@
 {
  "auto": true,
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "miss": [],
  "list": [
-  {
-   "id": "ah-2026000616",
-   "kind": "priv",
-   "org": "청약홈",
-   "type": "민영 분양",
-   "name": "검단 서해그랑블 라비에",
-   "at": "인천 검단구 왕길동",
-   "g": "인천",
-   "reg": 0,
-   "steps": [
-    [
-     "특별공급",
-     "2026-12-28"
-    ],
-    [
-     "1순위",
-     "2026-12-29"
-    ],
-    [
-     "2순위",
-     "2026-12-30"
-    ]
-   ],
-   "res": "2027-01-07",
-   "units": 620,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616",
-   "direct": true,
-   "price": 59980,
-   "area": 84,
-   "priceNote": "가장 높은 분양가 기준이에요."
-  },
-  {
-   "id": "ah-2026000628",
-   "kind": "priv",
-   "org": "청약홈",
-   "type": "민영 분양",
-   "name": "영종에테르자이르네",
-   "at": "인천 영종구 운남동",
-   "g": "인천",
-   "reg": 0,
-   "steps": [
-    [
-     "특별공급",
-     "2026-12-28"
-    ],
-    [
-     "1순위",
-     "2026-12-29"
-    ],
-    [
-     "2순위",
-     "2026-12-30"
-    ]
-   ],
-   "res": "2027-01-07",
-   "units": 438,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
-   "direct": true,
-   "price": 59370,
-   "area": 84,
-   "priceNote": "가장 높은 분양가 기준이에요."
-  },
-  {
-   "id": "ah-2026000642",
-   "kind": "priv",
-   "org": "청약홈",
-   "type": "민영 분양",
-   "name": "지웰 엘리움 양주 덕계역(2회차)",
-   "at": "경기 양주시 덕계동",
-   "g": "양주시",
-   "reg": 0,
-   "steps": [
-    [
-     "특별공급",
-     "2026-12-28"
-    ],
-    [
-     "1순위",
-     "2026-12-29"
-    ],
-    [
-     "2순위",
-     "2026-12-30"
-    ]
-   ],
-   "res": "2027-01-06",
-   "units": 240,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642",
-   "direct": true,
-   "price": 35100,
-   "area": 49,
-   "priceNote": "가장 높은 분양가 기준이에요."
-  },
-  {
-   "id": "ah-2026000648",
-   "kind": "pub",
-   "org": "청약홈",
-   "type": "공공분양",
-   "name": "수원당수지구 B-3블록 공공분양주택",
-   "at": "경기 수원시 권선구 당수동",
-   "g": "수원시",
-   "reg": 0,
-   "steps": [
-    [
-     "1순위",
-     "2026-12-28",
-     "2026-12-29"
-    ],
-    [
-     "2순위",
-     "2026-12-30"
-    ]
-   ],
-   "res": "2027-01-14",
-   "units": 394,
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
-   "direct": true,
-   "price": 50801,
-   "area": 59,
-   "priceNote": "가장 높은 분양가 기준이에요."
-  },
-  {
-   "id": "ah-2026930054",
-   "kind": "left",
-   "org": "청약홈",
-   "type": "불법행위 재공급",
-   "name": "동작 보라매역 프리센트",
-   "at": "서울 동작구 신대방동",
-   "g": "서울",
-   "reg": 1,
-   "steps": [
-    [
-     "특별공급",
-     "2026-12-29"
-    ],
-    [
-     "일반공급",
-     "2026-12-30"
-    ]
-   ],
-   "res": "2027-01-05",
-   "units": 2,
-   "req": {
-    "ask": "청약통장이 없어도 되지만 사는 곳 조건이 있을 수 있어요. 공고문에서 확인해 주세요."
-   },
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
-   "direct": true,
-   "price": 68700,
-   "area": 43,
-   "priceNote": "가장 높은 분양가 기준이에요."
-  },
-  {
-   "id": "my-21681",
-   "kind": "rent",
-   "org": "LH",
-   "type": "행복주택",
-   "name": "과천주암 C2블록 신혼희망타운 행복주택",
-   "at": "경기 과천시",
-   "g": "과천시",
-   "reg": 1,
-   "steps": [
-    [
-     "접수",
-     "2026-12-28",
-     "2026-12-30"
-    ]
-   ],
-   "res": "2027-04-27",
-   "units": 342,
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-   "direct": true,
-   "dep": [
-    19960
-   ],
-   "mon": [
-    80
-   ],
-   "who": [
-    "new",
-    "eng",
-    "sp"
-   ],
-   "req": {
-    "inc": [
-     100,
-     120
-    ],
-    "add": true,
-    "asset": 34500,
-    "car": 4542
-   }
-  },
   {
    "id": "ah-2026000644",
    "kind": "pub",
@@ -636,6 +444,37 @@
    }
   },
   {
+   "id": "ah-2026000647",
+   "kind": "priv",
+   "org": "청약홈",
+   "type": "민영 분양",
+   "name": "구리갈매역세권 S-1블록 우미 린 더 시그니처",
+   "at": "경기 구리시",
+   "g": "구리시",
+   "reg": 1,
+   "steps": [
+    [
+     "특별공급",
+     "2027-01-11"
+    ],
+    [
+     "1순위",
+     "2027-01-12"
+    ],
+    [
+     "2순위",
+     "2027-01-13"
+    ]
+   ],
+   "res": "2027-01-19",
+   "units": 734,
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647",
+   "direct": true,
+   "price": 80400,
+   "area": 84,
+   "priceNote": "가장 높은 분양가 기준이에요."
+  },
+  {
    "id": "my-21715",
    "kind": "rent",
    "org": "LH",
@@ -657,6 +496,43 @@
    "direct": true,
    "req": {
     "ask": "소득과 자산 기준은 공고문에서 확인해 주세요."
+   }
+  },
+  {
+   "id": "my-21722",
+   "kind": "rent",
+   "org": "LH",
+   "type": "통합공공임대",
+   "name": "의왕초평 A-4블록 통합공공임대주택 최초",
+   "at": "경기 의왕시",
+   "g": "의왕시",
+   "reg": 1,
+   "steps": [
+    [
+     "접수",
+     "2027-01-11",
+     "2027-01-13"
+    ]
+   ],
+   "res": "2027-05-17",
+   "units": 191,
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021249&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+   "direct": true,
+   "dep": [
+    1909
+   ],
+   "mon": [
+    14
+   ],
+   "req": {
+    "mid": [
+     0,
+     384.6357,
+     629.8938,
+     803.8554
+    ],
+    "asset": 34500,
+    "car": 4542
    }
   },
   {
@@ -734,27 +610,55 @@
    }
   },
   {
-   "id": "my-1540",
+   "id": "my-1544",
    "kind": "pub",
    "org": "LH",
-   "type": "신혼희망타운 공공분양",
-   "name": "안산신길2 A-1블록 신혼희망타운(공공분양)",
-   "at": "경기 안산시 단원구",
-   "g": "안산시",
+   "type": "공공분양",
+   "name": "병점복합타운 주복1블록 오피스텔 분양광고",
+   "at": "경기 화성시 병점구",
+   "g": "화성시",
    "reg": 0,
    "steps": [
     [
      "접수",
+     "2027-01-14",
+     "2027-01-15"
+    ]
+   ],
+   "res": "2027-01-20",
+   "units": 54,
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061241&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+   "direct": true,
+   "price": 49370,
+   "priceNote": "가장 높은 분양가 기준이에요."
+  },
+  {
+   "id": "ah-2026820016",
+   "kind": "pub",
+   "org": "청약홈",
+   "type": "신혼희망타운 공공분양",
+   "hope": true,
+   "name": "안산신길2 A-1블록 신혼희망타운(공공분양)(본청약)",
+   "at": "경기 안산시 단원구 신길동",
+   "g": "안산시",
+   "reg": 0,
+   "steps": [
+    [
+     "1순위",
      "2027-01-11",
+     "2027-01-18"
+    ],
+    [
+     "2순위",
      "2027-01-19"
     ]
    ],
    "res": "2027-01-29",
    "units": 357,
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061243&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016",
    "direct": true,
-   "hope": true,
-   "price": 36649,
+   "price": 45914,
+   "area": 55,
    "priceNote": "가장 높은 분양가 기준이에요."
   },
   {
@@ -851,50 +755,59 @@
    "more": "공고는 1월 15일에 나올 예정이에요."
   },
   {
-   "id": "my-1542",
+   "id": "ah-2026000655",
    "kind": "pub",
-   "org": "LH",
+   "org": "청약홈",
    "type": "공공분양",
-   "name": "고양창릉 S-2블록 지분적립형 분양주택",
-   "at": "경기 고양시 덕양구",
+   "name": "고양창릉지구 S-2블록 지분적립형 분양주택",
+   "at": "경기 고양시 덕양구 도내동",
    "g": "고양시",
    "reg": 0,
    "steps": [
     [
-     "접수",
+     "1순위",
      "2027-01-25",
+     "2027-01-26"
+    ],
+    [
+     "2순위",
      "2027-01-27"
     ]
    ],
    "res": "2027-02-18",
    "units": 284,
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061242&ccrCnntSysDsCd=02&uppAisTpCd=55&aisTpCd=55&mi=1027",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000655&pblancNo=2026000655",
    "direct": true,
-   "more": "처음에는 집값의 일부만 내고 나머지 지분을 나눠서 사는 방식이에요.",
-   "price": 55414,
+   "price": 60181,
+   "area": 59,
    "priceNote": "가장 높은 분양가 기준이에요."
   },
   {
-   "id": "my-1543",
+   "id": "ah-2026000656",
    "kind": "pub",
-   "org": "LH",
+   "org": "청약홈",
    "type": "공공분양",
-   "name": "고양창릉 S-2블록 공공분양주택",
-   "at": "경기 고양시 덕양구",
+   "name": "고양창릉지구 S-2블록 공공분양주택",
+   "at": "경기 고양시 덕양구 도내동",
    "g": "고양시",
    "reg": 0,
    "steps": [
     [
-     "접수",
-     "2027-01-25",
+     "1순위",
+     "2027-01-25"
+    ],
+    [
+     "2순위",
+     "2027-01-26",
      "2027-01-27"
     ]
    ],
    "res": "2027-02-17",
    "units": 773,
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061244&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656",
    "direct": true,
-   "price": 49470,
+   "price": 60787,
+   "area": 59,
    "priceNote": "가장 높은 분양가 기준이에요."
   },
   {
