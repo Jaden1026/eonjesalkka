@@ -1,0 +1,21 @@
+{
+ "name": "언제살까",
+ "short_name": "언제살까",
+ "description": "우리 돈으로 언제 집을 살 수 있는지, 내게 맞는 청약이 언제인지 알려 줘요.",
+ "lang": "ko",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f4f7fb",
+ "theme_color": "#1a53d8",
+ "icons": [
+  { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+  { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+  { "src": "icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+ ],
+ "shortcuts": [
+  { "name": "청약", "url": "./#apply" },
+  { "name": "지도", "url": "./#map" }
+ ]
+}
