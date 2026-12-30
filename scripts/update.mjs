@@ -24,7 +24,7 @@ const gyeonggi = ctx.R[1];
 /** 주소에서 시도, 시군, 규제지역 여부를 찾는다 */
 function place(addr, sido) {
   const t = text(addr, 120).split(' '), s = SIDO[sido] || SIDO[t[0]]; if (!s) return null;
-  const rest = SIDO[t[0]] ? t.slice(1) : t, city = rest.find(x => /^[가-힣]+[시군]$/.test(x)), gu = rest.find(x => /^[가-힣]+구$/.test(x)), dong = rest.find(x => /^[가-힣0-9]+[동읍면가]$/.test(x));
+  const rest = SIDO[t[0]] ? t.slice(1) : t, city = rest.find(x => /^[가-힣]+[시군]$/.test(x)), gu = rest.find(x => /^[가-힣]+구$/.test(x) && !/지구$/.test(x)), dong = rest.find(x => /^[가-힣0-9]+[동읍면가]$/.test(x));
   const at = [s, s === '경기' ? city : null, gu, dong].filter(Boolean).join(' '), name = [city, gu].filter(Boolean).join(' ');
   const hit = s === '경기' ? gyeonggi.find(x => x[0] === name) || gyeonggi.find(x => x[0] === city) : null;
   return { s, at, g: s === '경기' ? city || '경기' : s, reg: s === '서울' ? 1 : hit ? hit[1] : 0 };
@@ -80,7 +80,7 @@ function sale(r) {
   if (near && far && near[1] === far[1]) S.push(['1순위', ...far.slice(1)]); else S.push(near, far);
   S.push(step('2순위', r.GNRL_RNK2_CRSPAREA_RCPTDE || r.GNRL_RNK2_ETC_AREA_RCPTDE, r.GNRL_RNK2_ETC_AREA_ENDDE || r.GNRL_RNK2_CRSPAREA_ENDDE)); let steps = S.filter(Boolean); if (!steps.length) steps = [step('청약', r.RCEPT_BGNDE, r.RCEPT_ENDDE)].filter(Boolean); if (!steps.length) return null;
   const pub = r.HOUSE_DTL_SECD === '03', rent = r.RENT_SECD === '1', hope = r.HOUSE_SECD === '10';
-  return { id: 'ah-' + r.PBLANC_NO, key: r, kind: rent ? 'rent' : pub || hope ? 'pub' : 'priv', org: '청약홈', type: rent ? '분양전환 임대' : hope ? '신혼희망타운 공공분양' : pub ? '공공분양' : '민영 분양', name: text(r.HOUSE_NM), at: pl.at, g: pl.g, reg: r.SPECLT_RDN_EARTH_AT === 'Y' || r.MDAT_TRGET_AREA_SECD === 'Y' ? 1 : 0, steps, res: date(r.PRZWNER_PRESNATN_DE), units: num(r.TOT_SUPLY_HSHLDCO), ...(rent ? { req: { ask: '살다가 나중에 살 수 있는 임대예요. 조건은 공고문에서 확인해 주세요.' } } : {}), url: link(r.PBLANC_URL, r.HMPG_ADRES) || 'https://www.applyhome.co.kr/', direct: !!link(r.PBLANC_URL) };
+  return { id: 'ah-' + r.PBLANC_NO, key: r, kind: rent ? 'rent' : pub || hope ? 'pub' : 'priv', org: '청약홈', type: rent ? '분양전환 임대' : hope ? '신혼희망타운 공공분양' : pub ? '공공분양' : '민영 분양', ...(hope ? { hope: true } : {}), name: text(r.HOUSE_NM), at: pl.at, g: pl.g, reg: r.SPECLT_RDN_EARTH_AT === 'Y' || r.MDAT_TRGET_AREA_SECD === 'Y' ? 1 : 0, steps, res: date(r.PRZWNER_PRESNATN_DE), units: num(r.TOT_SUPLY_HSHLDCO), ...(rent ? { req: { ask: '살다가 나중에 살 수 있는 임대예요. 조건은 공고문에서 확인해 주세요.' } } : {}), url: link(r.PBLANC_URL, r.HMPG_ADRES) || 'https://www.applyhome.co.kr/', direct: !!link(r.PBLANC_URL) };
 }
 function left(r, any) {
   const pl = place(r.HSSPLY_ADRES, r.SUBSCRPT_AREA_CODE_NM); if (!pl) return null;
@@ -98,9 +98,10 @@ function groups(rows, isSale) {
   const old = new Set(rows.map(r => text(r.beforePblancId)).filter(Boolean)), by = new Map(); for (const r of rows) { const id = text(r.pblancId); if (!id || old.has(id) || /취소/.test(r.sttusNm || '')) continue; by.set(id, [...(by.get(id) || []), r]); }
   return [...by].map(([id, g]) => {
     const r = g[0], pls = g.map(x => place(x.fullAdres || `${x.brtcNm} ${x.signguNm}`, x.brtcNm)).filter(Boolean), pl = pls[0], begin = g.map(x => date(x.beginDe)).filter(Boolean).sort()[0], fin = g.map(x => date(x.endDe)).filter(Boolean).sort().pop(); if (!pl || !fin) return null;
-    const names = [...new Set(g.map(x => [SIDO[x.brtcNm], text(x.signguNm, 12)].filter(Boolean).join(' ')))], type = text(r.suplyTyNm || (isSale ? '공공분양' : ''), 24) || '공공임대', name = text(r.pblancNm, 80).replace(/\s*(입주자|예비입주자|예비)?\s*(추가)?\s*모집\s*공고문?.*$/, '').trim() || text(r.pblancNm, 60), cnt = g.map(x => num(x.sumSuplyCo) || num(x.suplyHoCo)), same = cnt.every(c => c === cnt[0]);
+    const names = [...new Set(g.map(x => [SIDO[x.brtcNm], text(x.signguNm, 12)].filter(Boolean).join(' ')))], type = text(r.suplyTyNm || (isSale ? '공공분양' : ''), 24) || '공공임대', name = text(r.pblancNm, 80).replace(/_/g, ' ').replace(/\s*(예비)?\s*(입주자)?\s*(추가)?\s*모집\s*(공고문?)?\s*(\(.*\))?$/, '').replace(/\s*(입주자)?\s*모집\s*공고.*$/, '').trim() || text(r.pblancNm, 60), cnt = g.map(x => num(x.sumSuplyCo) || num(x.suplyHoCo)), same = cnt.every(c => c === cnt[0]);
     const n = { id: 'my-' + id, kind: isSale ? 'pub' : 'rent', org: ORG(r.suplyInsttNm), type: /예비/.test(r.pblancNm || '') ? type + ' 예비입주자' : type, name, at: names.length > 2 ? `${names[0]} 외 ${names.length - 1}곳` : names.map((x, i) => i ? x.replace(/^\S+ /, '') : x).join('·'), g: pl.g, reg: pl.reg, steps: [begin && begin < fin ? ['접수', begin, fin] : ['접수' + (begin ? '' : ' 마감'), fin]], res: date(r.przwnerPresnatnDe), units: same ? cnt[0] : cnt.reduce((a, b) => a + b, 0), url: link(r.url, r.pcUrl, r.mobileUrl) || 'https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcView.do', direct: !!link(r.url, r.pcUrl, r.mobileUrl) };
     if (begin && (Date.parse(fin) - Date.parse(begin)) / 864e5 > 40) { n.always = true; n.steps[0][0] = '계속 접수'; n.more = '오래 열려 있는 공고라 이미 다 찼을 수 있어요. 남은 집이 있는지 먼저 확인해 주세요.'; }
+    if (isSale && /신혼희망타운/.test(name)) { n.hope = true; n.type = '신혼희망타운 공공분양'; } if (isSale && /지분적립/.test(name)) n.more = '처음에는 집값의 일부만 내고 나머지 지분을 나눠서 사는 방식이에요.';
     if (isSale) { const p = range(g.map(x => man(num(x.enty) + num(x.prtpay) + num(x.surlus)))); if (p && p[0] > 3000) { n.price = p[p.length - 1]; n.priceNote = '가장 높은 분양가 기준이에요.'; } }
     else { const d = range(g.map(x => man(num(x.rentGtn)))), m = range(g.map(x => man(num(x.mtRntchrg)))); if (d) n.dep = d; if (d && m) n.mon = m; Object.assign(n, rule(type, r.pblancNm || '')); }
     return n;
