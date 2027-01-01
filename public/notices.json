@@ -1,14 +1,7 @@
 {
  "auto": true,
  "checked": "2027-01-01",
- "miss": [
-  "마이홈 임대 서울",
-  "마이홈 공공분양 서울",
-  "마이홈 임대 경기",
-  "마이홈 공공분양 경기",
-  "마이홈 임대 인천",
-  "마이홈 공공분양 인천"
- ],
+ "miss": [],
  "list": [
   {
    "id": "ah-2026000644",
@@ -540,6 +533,130 @@
     ],
     "asset": 34500,
     "car": 4542
+   }
+  },
+  {
+   "id": "my-21728",
+   "kind": "rent",
+   "org": "LH",
+   "type": "매입임대 예비입주자",
+   "name": "[경기남부] 신혼·신생아 매입임대주택Ⅱ(전세형)",
+   "at": "경기 오산시·군포시",
+   "g": "오산시",
+   "reg": 0,
+   "steps": [
+    [
+     "접수",
+     "2027-01-11",
+     "2027-01-13"
+    ]
+   ],
+   "res": "2027-03-31",
+   "units": 256,
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021246&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "direct": true,
+   "who": [
+    "new",
+    "eng",
+    "sp",
+    "baby"
+   ],
+   "req": {
+    "inc": [
+     130,
+     200
+    ],
+    "asset": 36200,
+    "ask": "유형에 따라 소득 기준이 더 낮을 수 있어요. 공고문에서 확인해 주세요."
+   }
+  },
+  {
+   "id": "my-21729",
+   "kind": "rent",
+   "org": "LH",
+   "type": "매입임대 예비입주자",
+   "name": "[경기남부] 신혼·신생아 매입임대주택Ⅰ",
+   "at": "경기 수원시 권선구 외 3곳",
+   "g": "수원시",
+   "reg": 0,
+   "steps": [
+    [
+     "접수",
+     "2027-01-11",
+     "2027-01-13"
+    ]
+   ],
+   "res": "2027-03-31",
+   "units": 142,
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021245&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "direct": true,
+   "who": [
+    "new",
+    "eng",
+    "sp",
+    "baby"
+   ],
+   "req": {
+    "inc": [
+     130,
+     200
+    ],
+    "asset": 36200,
+    "ask": "유형에 따라 소득 기준이 더 낮을 수 있어요. 공고문에서 확인해 주세요."
+   }
+  },
+  {
+   "id": "my-21735",
+   "kind": "rent",
+   "org": "LH",
+   "type": "매입임대 예비입주자",
+   "name": "[경기남부] 수원시 청년 매입임대주택",
+   "at": "경기",
+   "g": "경기",
+   "reg": 0,
+   "steps": [
+    [
+     "접수",
+     "2027-01-11",
+     "2027-01-13"
+    ]
+   ],
+   "res": "2027-03-31",
+   "units": 168,
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021250&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "direct": true,
+   "who": [
+    "yng"
+   ],
+   "req": {
+    "ask": "본인과 부모 소득을 함께 볼 수 있어요. 공고문에서 확인해 주세요."
+   }
+  },
+  {
+   "id": "my-21739",
+   "kind": "rent",
+   "org": "LH",
+   "type": "매입임대 예비입주자",
+   "name": "[경기 군포·안산시] 26년 3차 기숙사형 청년주택",
+   "at": "경기 군포시·경기",
+   "g": "군포시",
+   "reg": 0,
+   "steps": [
+    [
+     "접수",
+     "2027-01-11",
+     "2027-01-13"
+    ]
+   ],
+   "res": "2027-03-19",
+   "units": 10,
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021260&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "direct": true,
+   "who": [
+    "yng"
+   ],
+   "req": {
+    "ask": "본인과 부모 소득을 함께 볼 수 있어요. 공고문에서 확인해 주세요."
    }
   },
   {
